@@ -1,0 +1,2 @@
+# EPISTASIS-AI-An-Intelligent-Genetic-Variant-Interaction-Analysis-Platform
+EPISTASIS AI is an advanced bioinformatics platform designed to identify and analyse interactions between genetic variants using statistical and machine learning techniques. It performs genotype quality checks, pairwise interaction analysis, statistical significance testing, and FDR correction to identify potentially important genetic 
